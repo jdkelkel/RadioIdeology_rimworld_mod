@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Radio Ideology</name>
+    <author>Kel</author>
+    <packageId>Kel.RadioIdeology</packageId>
+    <description>Adds a radio station building that allows ideological broadcasting. Boost colony mood, reduce prisoner resistance, attract new settlers, and spread your ideology — but beware of angering rival factions.</description>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>Ludeon.RimWorld</packageId>
+            <displayName>RimWorld</displayName>
+            <steamWorkshopUrl>steam://url/SteamWorkshop</steamWorkshopUrl>
+        </li>
+        <li>
+            <packageId>Ludeon.RimWorld.Ideology</packageId>
+            <displayName>Ideology</displayName>
+            <steamWorkshopUrl>steam://url/SteamWorkshop</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+</ModMetaData>
