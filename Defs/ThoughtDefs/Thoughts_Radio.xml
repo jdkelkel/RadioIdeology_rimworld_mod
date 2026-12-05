@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- Positive mood from radio broadcast -->
+    <ThoughtDef>
+
+        <defName>RadioMood</defName>
+
+        <thoughtClass>Thought_Memory</thoughtClass>
+        <durationDays>1</durationDays>
+        <stackLimit>1</stackLimit>
+
+        <stages>
+            <li>
+                <label>listened to radio broadcast</label>
+                <description>The radio is playing our ideology's message. It's nice to hear.</description>
+                <baseMoodEffect>2</baseMoodEffect>
+            </li>
+            <li>
+                <label>inspired by radio broadcast</label>
+                <description>The radio broadcast was powerful and moving. Our message resonates.</description>
+                <baseMoodEffect>4</baseMoodEffect>
+            </li>
+            <li>
+                <label>uplifted by radio broadcast</label>
+                <description>The broadcast was absolutely electrifying! Our ideology's voice rings across the land.</description>
+                <baseMoodEffect>6</baseMoodEffect>
+            </li>
+        </stages>
+
+    </ThoughtDef>
+
+    <!-- Negative mood from hostile propaganda -->
+    <ThoughtDef>
+
+        <defName>RadioHostilePropaganda</defName>
+
+        <thoughtClass>Thought_Memory</thoughtClass>
+        <durationDays>2</durationDays>
+        <stackLimit>1</stackLimit>
+
+        <stages>
+            <li>
+                <label>heard hostile propaganda</label>
+                <description>Someone broadcast hostile propaganda against us on the radio. It's unsettling.</description>
+                <baseMoodEffect>-5</baseMoodEffect>
+            </li>
+        </stages>
+
+    </ThoughtDef>
+
+</Defs>

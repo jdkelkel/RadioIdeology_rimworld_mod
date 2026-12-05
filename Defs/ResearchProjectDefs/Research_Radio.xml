@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ResearchProjectDef>
+
+        <defName>RadioBroadcasting</defName>
+
+        <label>radio broadcasting</label>
+
+        <description>Learn how to construct and operate a radio broadcasting station to spread your ideology's message across the region.</description>
+
+        <baseCost>1200</baseCost>
+
+        <techLevel>Industrial</techLevel>
+
+        <prerequisites>
+            <li>Electricity</li>
+        </prerequisites>
+
+        <researchViewX>8.00</researchViewX>
+        <researchViewY>3.50</researchViewY>
+
+        <tab>Main</tab>
+
+    </ResearchProjectDef>
+
+</Defs>

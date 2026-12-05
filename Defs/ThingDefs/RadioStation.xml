@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+
+        <defName>RadioStation</defName>
+
+        <label>radio station</label>
+
+        <description>A radio broadcasting station that transmits ideological messages across the region. Requires an operator nearby to function. The strength of the broadcast depends on the operator's social skill and mood. Can attract new settlers, inspire colonists, and reduce prisoner resistance — but also risks offending rival factions.</description>
+
+        <thingClass>RadioIdeology.Building_RadioStation</thingClass>
+
+        <altitudeLayer>Building</altitudeLayer>
+
+        <passability>PassThroughOnly</passability>
+        <pathCost>50</pathCost>
+        <fillPercent>0.5</fillPercent>
+
+        <canOverlapZones>false</canOverlapZones>
+
+        <graphicData>
+            <texPath>Things/Building/RadioStation</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(2,2)</drawSize>
+            <shadowData>
+                <volume>(1.5, 0.4, 1.5)</volume>
+                <offset>(0,0,-0.1)</offset>
+            </shadowData>
+        </graphicData>
+
+        <size>(2,2)</size>
+
+        <rotatable>false</rotatable>
+
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToBuild>3500</WorkToBuild>
+            <Flammability>0.5</Flammability>
+            <Beauty>-2</Beauty>
+        </statBases>
+
+        <costList>
+            <Steel>120</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+
+        <comps>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>200</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Breakdownable" />
+        </comps>
+
+        <building>
+            <isEdifice>true</isEdifice>
+        </building>
+
+        <researchPrerequisites>
+            <li>RadioBroadcasting</li>
+        </researchPrerequisites>
+
+        <designationCategory>Misc</designationCategory>
+
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+
+        <tickerType>Normal</tickerType>
+
+    </ThingDef>
+
+</Defs>
